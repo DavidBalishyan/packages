@@ -39439,5 +39439,16 @@
     "description": "A Nim wrapper around the Apache Arrow C API.",
     "license": "MIT",
     "web": "https://github.com/BontaVlad/narrow"
+  },
+  {
+    "name": "bigint",
+    "url": "https://github.com/DavidBalishyan/nim-bigint",
+    "method": "git",
+    "tags": [
+      "v0.0.1"
+    ],
+    "description": "Arbitrary-precision integer library for Nim",
+    "license": "MIT",
+    "web": "https://github.com/DavidBalishyan/nim-bigint"
   }
 ]
